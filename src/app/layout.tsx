@@ -146,6 +146,8 @@ export default async function RootLayout({
       <Providers locale={person.locale ?? "en"}>
         <Column
           as="body"
+          // Browser extensions (e.g. Grammarly) add attributes to <body> before React loads
+          suppressHydrationWarning
           background="page"
           fillWidth
           style={{ minHeight: "100vh" }}
