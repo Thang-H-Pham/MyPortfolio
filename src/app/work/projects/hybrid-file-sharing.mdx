@@ -1,0 +1,24 @@
+---
+title: "Hybrid File Sharing"
+publishedAt: "2026-11-01"
+summary: "A multithreaded Python TCP server for a hybrid client-server and peer-to-peer file-sharing system, with secure logins and 59 pytest tests."
+images:
+  - "/images/projects/hybrid-file-sharing.svg"
+link: "https://github.com/Thang-H-Pham/Hybrid_File_Sharing"
+---
+
+## Overview
+
+A two-person hybrid file-sharing system in **Python**. I built the multithreaded TCP server, and integrated a teammate's peer-to-peer download feature into it.
+
+## What I built
+
+- **Multithreaded TCP server** with a lock-protected cache of uploaded and peer-shared files, plus input validation so invalid commands can't crash it.
+- **Registration and login** with PBKDF2-SHA256 salted password hashing (100,000 iterations), and 1-hour session IDs so users can reconnect without a password.
+- **59 pytest tests** covering registration, login, sessions, file transfers and error handling.
+
+## Technologies used
+
+Python · TCP/UDP sockets · Multithreading · pytest
+
+[View the code on GitHub](https://github.com/Thang-H-Pham/Hybrid_File_Sharing)
