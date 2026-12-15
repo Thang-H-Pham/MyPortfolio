@@ -37,9 +37,10 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ structure, about }) =
   return (
     <Column
       left="0"
+      // Anchored low on the screen so it never crowds the photo, city and languages above it
       style={{
-        top: "50%",
-        transform: "translateY(-50%)",
+        top: "auto",
+        bottom: "clamp(5rem, 12vh, 9rem)",
         whiteSpace: "nowrap",
       }}
       position="fixed"

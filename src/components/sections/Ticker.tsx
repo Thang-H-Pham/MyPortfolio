@@ -1,33 +1,38 @@
-import { Icon, Row, Scroller, Text } from "@once-ui-system/core";
+import { Icon, Row, Text } from "@once-ui-system/core";
 import { home } from "@/resources";
+import styles from "./Ticker.module.scss";
+import { TickerTrack } from "./TickerTrack";
 
 export function Ticker() {
   if (!home.ticker || home.ticker.length === 0) return null;
+  const highlights = new Set(home.tickerHighlights ?? []);
+
+  const words = (copy: number) =>
+    home.ticker!.map((word) => (
+      <Row key={`${copy}-${word}`} gap="48" vertical="center" paddingRight="48">
+        <Text
+          textVariant="display-default-xs"
+          onBackground={highlights.has(word) ? "brand-medium" : "neutral-strong"}
+          weight={highlights.has(word) ? "strong" : undefined}
+          wrap="nowrap"
+        >
+          {word}
+        </Text>
+        <Icon name="sparkle" size="s" onBackground="brand-medium" aria-hidden />
+      </Row>
+    ));
 
   return (
-    <Row
-      fillWidth
-      paddingY="24"
-      borderTop
-      borderBottom
-      aria-label="What I do"
-      style={{
-        maskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
-        WebkitMaskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
-      }}
-    >
-      <Scroller auto={{ speed: "slow", hover: "pause", gap: 48 }} fillWidth fadeColor="page">
-        <Row gap="48" vertical="center" paddingRight="48">
-          {home.ticker.map((word) => (
-            <Row key={word} gap="48" vertical="center">
-              <Text textVariant="display-default-xs" onBackground="neutral-strong" wrap="nowrap">
-                {word}
-              </Text>
-              <Icon name="sparkle" size="s" onBackground="brand-medium" aria-hidden />
-            </Row>
-          ))}
-        </Row>
-      </Scroller>
+    <Row fillWidth paddingY="24" borderTop borderBottom>
+      <div className={styles.viewport} role="marquee" aria-label="What I do">
+        {/* The list twice, so the loop is seamless; the copy is hidden from screen readers */}
+        <TickerTrack>
+          <Row vertical="center">{words(0)}</Row>
+          <Row vertical="center" aria-hidden>
+            {words(1)}
+          </Row>
+        </TickerTrack>
+      </div>
     </Row>
   );
 }

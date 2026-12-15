@@ -76,7 +76,7 @@ export default function About() {
       {about.tableOfContent.display && (
         <Column
           left="0"
-          style={{ top: "50%", transform: "translateY(-50%)" }}
+          // No transform here: it would make the fixed list inside measure from this box, not the screen
           position="fixed"
           paddingLeft="24"
           gap="32"

@@ -182,6 +182,8 @@ export interface Home extends BasePageConfig {
   availability?: string;
   /** Words for the ticker section and the terminal hero, e.g. what you do or tools you use */
   ticker?: string[];
+  /** Ticker words to highlight in the brand color */
+  tickerHighlights?: string[];
   /** The contact section: a short invitation plus buttons for your social links */
   contact?: {
     title: React.ReactNode;

@@ -124,6 +124,7 @@ const home: Home = {
     "Responsive design",
     "AI-assisted development",
   ],
+  tickerHighlights: ["Full-stack development", "Java", "AI-assisted development"],
   contact: {
     title: "Let's build something together",
     description:

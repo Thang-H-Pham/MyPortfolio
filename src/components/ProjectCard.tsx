@@ -41,27 +41,28 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
           alt: title,
         }))}
       />
+      {/* Caption: same width as the image above it, stacked, so it sits balanced under it */}
       <Flex
-        s={{ direction: "column" }}
+        direction="column"
         fillWidth
-        paddingX="s"
-        paddingTop="12"
+        style={{ maxWidth: "600px", marginInline: "auto" }}
+        paddingTop="8"
         paddingBottom="24"
-        gap="l"
+        gap="12"
       >
         {title && (
-          <Flex flex={5}>
+          <Flex>
             {/* A card title, not a section of the page: keep it out of "On this page" */}
-            <Heading as="h2" wrap="balance" textVariant="heading-strong-xl" data-exclude-nav>
+            <Heading as="h2" wrap="balance" textVariant="heading-strong-l" data-exclude-nav>
               {title}
             </Heading>
           </Flex>
         )}
         {(avatars?.length > 0 || description?.trim() || hasContent) && (
-          <Column flex={7} gap="16">
+          <Column gap="12">
             {avatars?.length > 0 && <AvatarGroup avatars={avatars} size="m" reverse />}
             {description?.trim() && (
-              <Text wrap="balance" textVariant="body-default-s" onBackground="neutral-weak">
+              <Text wrap="pretty" textVariant="body-default-m" onBackground="neutral-weak">
                 {description}
               </Text>
             )}
