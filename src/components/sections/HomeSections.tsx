@@ -15,6 +15,7 @@ import { PostsFeatured } from "./PostsFeatured";
 import { PostsGrid } from "./PostsGrid";
 import { PostsList } from "./PostsList";
 import { Ticker } from "./Ticker";
+import { SkillsList } from "./SkillsList";
 import { WorkBento } from "./WorkBento";
 import { WorkIndex } from "./WorkIndex";
 
@@ -27,6 +28,8 @@ function Section({ section }: { section: HomeSection }) {
       return <HeroCentered />;
     case "ticker":
       return <Ticker />;
+    case "skills":
+      return <SkillsList />;
     case "work":
       if (section.variant === "index") return <WorkIndex range={section.range} />;
       if (section.variant === "bento") return <WorkBento range={section.range} />;

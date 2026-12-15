@@ -69,8 +69,8 @@ const styleOverrides: Partial<StyleConfig> = {
 // Example: [{ type: "hero", variant: "split" }, { type: "work", variant: "index" }]
 const homeSections: HomeSection[] = [
   { type: "hero", variant: "split" },
-  { type: "ticker" },
   { type: "work", variant: "bento" },
+  { type: "skills" },
   { type: "gallery", variant: "marquee" },
   { type: "contact" },
 ];

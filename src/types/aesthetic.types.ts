@@ -40,6 +40,8 @@ export type HomeSection =
   | { type: "hero"; variant: HeroVariant }
   /** A scrolling strip of the words in `home.ticker` (content.tsx). */
   | { type: "ticker" }
+  /** Every skill from the About page, grouped by category. */
+  | { type: "skills" }
   /** `range` picks projects by position, newest first: [1, 1] is the newest only. */
   | { type: "work"; variant: WorkVariant; range?: [number, number?] }
   | { type: "posts"; variant: PostsVariant; range?: [number, number?] }
