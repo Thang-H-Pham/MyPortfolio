@@ -182,6 +182,8 @@ export interface Home extends BasePageConfig {
   availability?: string;
   /** Words for the ticker section and the terminal hero, e.g. what you do or tools you use */
   ticker?: string[];
+  /** Skill names to feature on the home page; must match tag names in about.technical.skills */
+  featuredSkills?: string[];
   /** The contact section: a short invitation plus buttons for your social links */
   contact?: {
     title: React.ReactNode;

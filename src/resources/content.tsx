@@ -124,6 +124,7 @@ const home: Home = {
     "Responsive design",
     "AI-assisted development",
   ],
+  featuredSkills: ["Java", "TypeScript", "Python", "Svelte", "SQL", "Tailwind CSS"],
   contact: {
     title: "Let's build something together",
     description:
