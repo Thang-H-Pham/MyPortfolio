@@ -18,7 +18,7 @@ import { aesthetics, type AestheticName } from "./aesthetics";
 import { aiSearchBots, aiTrainingBots } from "./aiCrawlers";
 
 // IMPORTANT: Replace with your own domain address - it's used for SEO in meta tags and schema
-const baseURL: string = "https://my-portfolio.vercel.app"; // TODO: replace with your Vercel URL
+const baseURL: string = "https://thangpham.vercel.app";
 
 const routes: RoutesConfig = {
   "/": true,
