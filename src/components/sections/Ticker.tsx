@@ -5,7 +5,17 @@ export function Ticker() {
   if (!home.ticker || home.ticker.length === 0) return null;
 
   return (
-    <Row fillWidth paddingY="24" borderTop borderBottom aria-label="What I do">
+    <Row
+      fillWidth
+      paddingY="24"
+      borderTop
+      borderBottom
+      aria-label="What I do"
+      style={{
+        maskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+        WebkitMaskImage: "linear-gradient(to right, transparent, black 8%, black 92%, transparent)",
+      }}
+    >
       <Scroller auto={{ speed: "slow", hover: "pause", gap: 48 }} fillWidth fadeColor="page">
         <Row gap="48" vertical="center" paddingRight="48">
           {home.ticker.map((word) => (

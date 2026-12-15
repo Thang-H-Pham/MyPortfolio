@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="ApplyTrack Kanban board: job applications moving through Saved, Applied, Interview and Offer columns">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1422"/>
+      <stop offset="1" stop-color="#0F1B2D"/>
+    </linearGradient>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#AEBDCE" opacity="0.10"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7FB2E5" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7FB2E5" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      text { font-family: Lexend, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .col { fill: #0b2a4f; fill-opacity: 0.55; stroke: #AEBDCE; stroke-opacity: 0.25; stroke-width: 2; }
+      .head { fill: #ffffff; font-size: 34px; font-weight: 700; }
+      .count { fill: #AEBDCE; font-size: 26px; font-weight: 500; opacity: 0.8; }
+      .card { fill: #0b2a4f; stroke: #7FB2E5; stroke-opacity: 0.55; stroke-width: 2; }
+      .line { fill: #AEBDCE; opacity: 0.55; }
+      .line2 { fill: #AEBDCE; opacity: 0.3; }
+      .title { fill: #ffffff; font-size: 64px; font-weight: 700; }
+      .sub { fill: #AEBDCE; font-size: 30px; font-weight: 500; opacity: 0.85; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <ellipse cx="800" cy="520" rx="760" ry="380" fill="url(#glow)"/>
+
+  <text x="100" y="130" class="title">ApplyTrack</text>
+  <text x="100" y="180" class="sub">SvelteKit · TypeScript · Supabase</text>
+
+  <!-- Columns -->
+  <g>
+    <rect x="100" y="240" width="320" height="560" rx="24" class="col"/>
+    <text x="132" y="296" class="head">Saved</text><text x="388" y="296" class="count" text-anchor="end">3</text>
+    <rect x="124" y="324" width="272" height="112" rx="16" class="card"/>
+    <rect x="148" y="352" width="180" height="16" rx="8" class="line"/><rect x="148" y="388" width="120" height="14" rx="7" class="line2"/>
+    <rect x="124" y="456" width="272" height="112" rx="16" class="card"/>
+    <rect x="148" y="484" width="200" height="16" rx="8" class="line"/><rect x="148" y="520" width="100" height="14" rx="7" class="line2"/>
+    <rect x="124" y="588" width="272" height="112" rx="16" class="card"/>
+    <rect x="148" y="616" width="160" height="16" rx="8" class="line"/><rect x="148" y="652" width="130" height="14" rx="7" class="line2"/>
+  </g>
+  <g>
+    <rect x="460" y="240" width="320" height="560" rx="24" class="col"/>
+    <text x="492" y="296" class="head">Applied</text><text x="748" y="296" class="count" text-anchor="end">2</text>
+    <rect x="484" y="324" width="272" height="112" rx="16" class="card"/>
+    <rect x="508" y="352" width="190" height="16" rx="8" class="line"/><rect x="508" y="388" width="110" height="14" rx="7" class="line2"/>
+    <rect x="484" y="456" width="272" height="112" rx="16" class="card"/>
+    <rect x="508" y="484" width="150" height="16" rx="8" class="line"/><rect x="508" y="520" width="120" height="14" rx="7" class="line2"/>
+  </g>
+  <g>
+    <rect x="820" y="240" width="320" height="560" rx="24" class="col"/>
+    <text x="852" y="296" class="head">Interview</text><text x="1108" y="296" class="count" text-anchor="end">1</text>
+    <!-- card being dragged -->
+    <g transform="rotate(-4 980 400)">
+      <rect x="844" y="330" width="272" height="112" rx="16" fill="#0b2a4f" stroke="#FFC857" stroke-width="4"/>
+      <rect x="868" y="358" width="200" height="16" rx="8" fill="#FFC857" opacity="0.9"/>
+      <rect x="868" y="394" width="120" height="14" rx="7" class="line2"/>
+    </g>
+  </g>
+  <g>
+    <rect x="1180" y="240" width="320" height="560" rx="24" class="col"/>
+    <text x="1212" y="296" class="head">Offer</text><text x="1468" y="296" class="count" text-anchor="end">0</text>
+    <rect x="1204" y="324" width="272" height="112" rx="16" fill="none" stroke="#AEBDCE" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="12 10"/>
+    <text x="1340" y="390" class="count" text-anchor="middle">Drop here</text>
+  </g>
+
+  <!-- Lock: row-level security -->
+  <g transform="translate(1420 96)">
+    <rect x="0" y="34" width="72" height="56" rx="12" fill="#0b2a4f" stroke="#7FB2E5" stroke-width="4"/>
+    <path d="M14 34 V22 a22 22 0 0 1 44 0 V34" fill="none" stroke="#7FB2E5" stroke-width="6"/>
+    <circle cx="36" cy="60" r="7" fill="#7FB2E5"/>
+  </g>
+</svg>

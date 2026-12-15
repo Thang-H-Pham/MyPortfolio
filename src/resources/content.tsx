@@ -5,7 +5,7 @@ const person: Person = {
   firstName: "Thang",
   lastName: "Pham",
   name: `Thang Pham`,
-  role: "Software Engineering Student",
+  role: "Computer Science Student",
   avatar: "/images/avatar.jpg",
   email: "thanghpham1506@gmail.com",
   location: "America/New_York", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
@@ -87,6 +87,7 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio of ${person.name}, a Computer Science student at Wentworth building full-stack and AI-powered software`,
+  photo: "/images/hero.png",
   headline: <>Building across the stack, from interfaces to servers</>,
   featured: {
     display: true,
@@ -115,6 +116,7 @@ const home: Home = {
   ticker: [
     "Full-stack development",
     "Svelte & SvelteKit",
+    "TypeScript",
     "Java",
     "Python",
     "Supabase & PostgreSQL",
@@ -178,8 +180,9 @@ const about: About = {
         role: "Web Developer",
         achievements: [
           <>
-            Building pages for the official HackBoston hackathon website as part of the tech team,
-            using Svelte and Tailwind CSS.
+            Built 4 pages (Team, Sponsors, Tracks & Prizes, Privacy Policy) for the official
+            HackBoston hackathon website using Svelte, TypeScript and Tailwind CSS, each merged
+            through a GitHub pull request.
           </>,
           <>
             Turned Figma designs into responsive layouts for mobile and desktop, including a
@@ -217,44 +220,54 @@ const about: About = {
     skills: [
       {
         title: "Languages",
-        description: <>Java for object-oriented programming, Python for servers and testing, and SQL for databases.</>,
+        description: <>Java, TypeScript, JavaScript, Python and SQL.</>,
         tags: [
           { name: "Java", icon: "java" },
+          { name: "TypeScript", icon: "typescript" },
+          { name: "JavaScript", icon: "javascript" },
           { name: "Python", icon: "python" },
           { name: "SQL", icon: "postgresql" },
         ],
         images: [],
       },
       {
-        title: "Web development",
-        description: <>Responsive, accessible interfaces and full-stack apps.</>,
+        title: "Web Development",
+        description: <>Svelte, Tailwind CSS, HTML, CSS, Vite and responsive design.</>,
         tags: [
-          { name: "HTML", icon: "html" },
-          { name: "CSS", icon: "css" },
-          { name: "JavaScript", icon: "javascript" },
           { name: "Svelte", icon: "svelte" },
           { name: "Tailwind CSS", icon: "tailwind" },
+          { name: "HTML", icon: "html" },
+          { name: "CSS", icon: "css" },
           { name: "Vite", icon: "vite" },
-          { name: "Supabase", icon: "supabase" },
+          { name: "Responsive Design", icon: "responsive" },
         ],
         images: [],
       },
       {
-        title: "Core competencies",
+        title: "Core Competencies",
         description: (
           <>Data structures & algorithms, object-oriented programming, network programming and multithreading.</>
         ),
-        tags: [],
+        tags: [
+          { name: "Data Structures & Algorithms", icon: "dsa" },
+          { name: "Object-Oriented Programming", icon: "oop" },
+          { name: "Network Programming", icon: "network" },
+          { name: "Multithreading", icon: "threads2" },
+        ],
         images: [],
       },
       {
-        title: "Tools",
-        description: <>Git, GitHub, Figma, Claude Code, Eclipse, VS Code, Wireshark and Linux/Ubuntu.</>,
+        title: "Tools & Technologies",
+        description: <>Git, GitHub, Figma, Claude Code, Eclipse, Visual Studio Code, Wireshark and Linux/Ubuntu.</>,
         tags: [
           { name: "Git", icon: "git" },
           { name: "GitHub", icon: "github" },
           { name: "Figma", icon: "figma" },
-          { name: "Linux", icon: "linux" },
+          { name: "Claude Code", icon: "claude" },
+          { name: "Eclipse", icon: "eclipse" },
+          { name: "Visual Studio Code", icon: "vscode" },
+          { name: "Wireshark", icon: "wireshark" },
+          { name: "Linux/Ubuntu", icon: "ubuntu" },
         ],
         images: [],
       },

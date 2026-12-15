@@ -166,6 +166,8 @@ export interface Home extends BasePageConfig {
    * The image needs to be put inside `/public/images/` directory
    */
   image: `/images/${string}` | string;
+  /** Optional photo for the home page hero. Defaults to person.avatar */
+  photo?: string;
   /** The headline of the home page */
   headline: React.ReactNode;
   /** Featured badge, which appears above the headline */

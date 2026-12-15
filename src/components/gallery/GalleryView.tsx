@@ -52,7 +52,7 @@ export default function GalleryView({ dimensions = {} }: { dimensions?: ImageDim
 
   return (
     <>
-      <Grid ref={gridRef} masonry columns={2} s={{ columns: 1 }}>
+      <Grid ref={gridRef} masonry columns={3} m={{ columns: 2 }} s={{ columns: 1 }}>
         {gallery.images.map((image, index) => {
           const shared = {
             priority: index < 10,

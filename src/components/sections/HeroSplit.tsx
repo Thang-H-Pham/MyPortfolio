@@ -8,7 +8,7 @@ import {
   Tag,
   Text,
 } from "@once-ui-system/core";
-import { HoloFx, RevealFx, TiltFx } from "@once-ui-system/fx";
+import { RevealFx, TiltFx } from "@once-ui-system/fx";
 import { about, home, person, routes } from "@/resources";
 import { isRouteEnabled } from "@/utils/routes";
 import { cityFromTimeZone } from "@/utils/cityFromTimeZone";
@@ -66,14 +66,13 @@ export function HeroSplit() {
       </Column>
       <Column flex={5} maxWidth="24rem" s={{ maxWidth: "20rem" }}>
         <RevealFx translateY="16" delay={150}>
-          <TiltFx fillWidth radius="xl" intensity={0.6}>
-            <HoloFx fillWidth radius="xl" overflow="hidden">
+          <TiltFx fillWidth radius="xl" intensity={0.25}>
               <Column fillWidth radius="xl" overflow="hidden" border="neutral-alpha-medium">
                 <Media
                   priority
-                  src={person.avatar}
+                  src={home.photo ?? person.avatar}
                   alt={person.name}
-                  aspectRatio="4 / 5"
+                  aspectRatio="1 / 1"
                   sizes="(max-width: 768px) 320px, 384px"
                   radius="none"
                 />
@@ -101,7 +100,6 @@ export function HeroSplit() {
                   )}
                 </Row>
               </Column>
-            </HoloFx>
           </TiltFx>
         </RevealFx>
       </Column>

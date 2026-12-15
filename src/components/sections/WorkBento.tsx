@@ -16,8 +16,8 @@ export function WorkBento({ range }: WorkBentoProps) {
       <SectionHeader title="Selected work" link={{ href: "/work", label: "All projects" }} />
       <Grid fillWidth columns={2} gap="16" s={{ columns: 1 }}>
         {projects.map((project, index) => {
-          // Every third tile, starting with the first, is a large one spanning two rows.
-          const large = index % 3 === 0;
+          // Even grid: every tile the same size, so the section stays balanced.
+          const large = false;
           const cover = project.metadata.images.find((src) => !src.endsWith(".mp4"));
           return (
             <TiltFx
@@ -33,8 +33,8 @@ export function WorkBento({ range }: WorkBentoProps) {
                 radius="l"
                 overflow="hidden"
                 padding="0"
-                minHeight={large ? 480 : 232}
-                s={{ minHeight: 280 }}
+                minHeight={300}
+                s={{ minHeight: 240 }}
               >
                 {cover && (
                   <Media

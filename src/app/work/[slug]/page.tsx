@@ -178,6 +178,8 @@ export default async function Project({
               priority
               aspectRatio="16 / 9"
               radius="m"
+              style={{ maxWidth: "600px", marginInline: "auto" }}
+              sizes="(max-width: 768px) 100vw, 600px"
               alt="image"
               src={post.metadata.images[0]}
             />

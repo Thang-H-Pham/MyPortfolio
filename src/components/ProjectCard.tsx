@@ -34,7 +34,8 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
   return (
     <Column fillWidth gap="m">
       <Carousel
-        sizes="(max-width: 960px) 100vw, 960px"
+        style={{ maxWidth: "600px", marginInline: "auto" }}
+        sizes="(max-width: 768px) 100vw, 600px"
         items={images.map((image) => ({
           slide: image,
           alt: title,

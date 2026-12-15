@@ -42,7 +42,15 @@ import {
   SiCss,
   SiPytest,
   SiLinux,
+  SiTypescript,
+  SiClaude,
+  SiEclipseide,
+  SiWireshark,
+  SiUbuntu,
 } from "react-icons/si";
+
+import { VscVscode } from "react-icons/vsc";
+import { TbBinaryTree, TbBoxModel2, TbNetwork, TbArrowsSplit, TbDevices } from "react-icons/tb";
 
 import { FaJava } from "react-icons/fa";
 
@@ -104,6 +112,17 @@ export const iconLibrary = {
   css: SiCss,
   pytest: SiPytest,
   linux: SiLinux,
+  typescript: SiTypescript,
+  claude: SiClaude,
+  eclipse: SiEclipseide,
+  wireshark: SiWireshark,
+  ubuntu: SiUbuntu,
+  vscode: VscVscode,
+  dsa: TbBinaryTree,
+  oop: TbBoxModel2,
+  network: TbNetwork,
+  threads2: TbArrowsSplit,
+  responsive: TbDevices,
   facebook: FaFacebook,
   pinterest: FaPinterest,
   whatsapp: FaWhatsapp,
